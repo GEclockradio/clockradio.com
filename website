@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Daniel's Homepage</title>
+</head>
+
+<body bgcolor="#C0C0C0" text="black" link="blue" vlink="purple">
+
+<center>
+  <h1>Welcome to Daniel's Homepage</h1>
+  <p><b>Best viewed in Netscape Navigator or Internet Explorer</b></p>
+</center>
+
+<hr>
+
+<table border="1" width="100%">
+<tr>
+<td width="20%" valign="top">
+
+  <b>Navigation</b>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">My Projects</a></li>
+    <li><a href="#">About Me</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+
+  <hr>
+
+  <p><b>Visitors:</b></p>
+  <p>000123</p>
+
+</td>
+
+<td width="80%" valign="top">
+
+  <h2>About Me</h2>
+  <p>Hello! My name is Daniel.</p>
+  <p>I enjoy working with vintage computers, radios, and trains.</p>
+
+  <h2>Latest Updates</h2>
+  <ul>
+    <li>Fixed my Windows XP machine</li>
+    <li>Experimenting with Baofeng UV-5R</li>
+    <li>Made a leather binocular case</li>
+  </ul>
+
+  <h2>Cool Links</h2>
+  <ul>
+    <li><a href="https://www.wikipedia.org">Wikipedia</a></li>
+    <li><a href="https://www.github.com">GitHub</a></li>
+  </ul>
+
+</td>
+</tr>
+</table>
+
+<hr>
+
+<center>
+  <p>© 1998 Daniel</p>
+</center>
+
+</body>
+</html>
